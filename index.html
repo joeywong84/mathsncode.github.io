@@ -203,10 +203,10 @@
 </section>
 
 <!-- Latest News Section (最新消息) -->
-<section id="news" class="py-16 bg-white border-t border-tiffany-200/80">
+<section id="news" class="py-16 bg-gradient-to-b from-tiffany-50 to-tiffany-100/70 border-t border-tiffany-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-12">
-            <span class="text-tiffany-600 font-bold tracking-widest uppercase text-xs sm:text-sm bg-tiffany-100 px-4 py-1.5 rounded-full border border-tiffany-200">Latest Updates</span>
+            <span class="text-tiffany-600 font-bold tracking-widest uppercase text-xs sm:text-sm bg-white px-4 py-1.5 rounded-full border border-tiffany-200 shadow-sm">Latest Updates</span>
             <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-slateDark mt-4 flex items-center justify-center gap-3">
                 <i class="fa-solid fa-bullhorn text-tiffany-500"></i>
                 <span>最新消息</span>
@@ -214,13 +214,64 @@
         </div>
 
         <div class="max-w-4xl mx-auto space-y-8">
-            <!-- News Card 1: 14-11-2026 (最新置頂) -->
+            <!-- News Card 1: 29-11-2026 (最新置頂喜訊) -->
             <div class="tiffany-card-accent p-6 sm:p-8 rounded-3xl glow-tiffany relative overflow-hidden">
                 <div class="flex flex-wrap items-center justify-between pb-4 mb-6 border-b border-tiffany-200 gap-3">
                     <div class="flex items-center gap-2 flex-wrap">
-                        <span class="px-3 py-1 rounded-full bg-amber-500 text-white text-xs font-bold shadow-sm">最新公告</span>
+                        <span class="px-3 py-1 rounded-full bg-amber-500 text-white text-xs font-bold shadow-sm">
+                            <i class="fa-solid fa-trophy mr-1"></i> 滿分喜訊
+                        </span>
                         <span class="text-sm font-bold text-tiffany-700 flex items-center gap-1.5">
-                            <i class="fa-regular fa-calendar-alt"></i> 14 - 11 - 2026 
+                            <i class="fa-regular fa-calendar-alt"></i> 29 - 11 - 2026
+                            <span class="inline-flex items-center gap-1 bg-tiffany-100 text-tiffany-800 px-2 py-0.5 rounded-md text-xs font-bold border border-tiffany-300 ml-1">
+                                <i class="fa-solid fa-pen-nib text-tiffany-600"></i> 黃老師
+                            </span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="space-y-6 text-slate-700">
+                    <!-- Congratulation Message -->
+                    <div class="bg-white p-5 sm:p-6 rounded-2xl border border-tiffany-100 shadow-sm">
+                        <h3 class="text-lg sm:text-xl font-extrabold text-brand-slateDark mb-3 flex items-center gap-2">
+                            <span class="w-8 h-8 rounded-lg bg-amber-100 text-amber-600 text-base flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-star"></i>
+                            </span>
+                            <span>熱烈祝賀！直資小學一年級 C 同學測驗勇奪滿分！</span>
+                        </h3>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-5">
+                            恭喜直資小學一年級 <strong class="text-tiffany-700">C 同學</strong> 在 2026-2027 年度第一次數學測驗（P.1 First Term Challenge）中取得 <strong class="text-amber-600 text-base">60 / 60 滿分</strong>的滿意成績！努力付出終見成果，繼續加油！
+                        </p>
+
+                        <!-- Exam Result Image -->
+                        <div class="rounded-xl overflow-hidden border border-tiffany-200 bg-slate-50 p-2 shadow-inner">
+                            <img src="test1.PNG" alt="直資小學一年級 C 同學數學測驗 60/60 滿分成績" class="w-full h-auto rounded-lg object-contain" />
+                        </div>
+                    </div>
+
+                    <!-- Audio Sharing Box -->
+                    <div class="bg-tiffany-50/90 p-5 rounded-2xl border border-tiffany-200 shadow-sm">
+                        <div class="flex items-center gap-2.5 mb-3">
+                            <div class="w-8 h-8 rounded-full bg-tiffany-500 text-white flex items-center justify-center text-sm shrink-0">
+                                <i class="fa-solid fa-microphone-lines"></i>
+                            </div>
+                            <span class="font-bold text-tiffany-900 text-sm sm:text-base">C 同學分享</span>
+                        </div>
+                        <audio controls class="w-full h-11 rounded-lg">
+                            <source src="studentC.mp3" type="audio/mpeg">
+                            您的瀏覽器不支援音訊播放功能。
+                        </audio>
+                    </div>
+                </div>
+            </div>
+
+            <!-- News Card 2: 14-11-2026 -->
+            <div class="tiffany-card p-6 sm:p-8 rounded-3xl relative overflow-hidden">
+                <div class="flex flex-wrap items-center justify-between pb-4 mb-6 border-b border-tiffany-200 gap-3">
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <span class="px-3 py-1 rounded-full bg-tiffany-600 text-white text-xs font-bold shadow-sm">課堂公告</span>
+                        <span class="text-sm font-bold text-tiffany-700 flex items-center gap-1.5">
+                            <i class="fa-regular fa-calendar-alt"></i> 14 - 11 - 2026
                             <span class="inline-flex items-center gap-1 bg-tiffany-100 text-tiffany-800 px-2 py-0.5 rounded-md text-xs font-bold border border-tiffany-300 ml-1">
                                 <i class="fa-solid fa-pen-nib text-tiffany-600"></i> 黃老師
                             </span>
@@ -263,64 +314,6 @@
                         <p class="text-sm sm:text-base font-bold text-amber-900 leading-relaxed">
                             感謝家長支持及寶貴意見! 現試堂時，家長可陪伴子女一同體驗，了解子女的強項弱項。
                         </p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- News Card 2: 31-10-2026 (過往公告) -->
-            <div class="tiffany-card p-6 sm:p-8 rounded-3xl relative overflow-hidden">
-                <div class="flex flex-wrap items-center justify-between pb-4 mb-6 border-b border-tiffany-200 gap-3">
-                    <div class="flex items-center gap-2 flex-wrap">
-                        <span class="px-3 py-1 rounded-full bg-tiffany-500 text-white text-xs font-bold">公告</span>
-                        <span class="text-sm font-bold text-tiffany-700 flex items-center gap-1.5">
-                            <i class="fa-regular fa-calendar-alt"></i> 31 - 10 - 2026 
-                            <span class="inline-flex items-center gap-1 bg-tiffany-100 text-tiffany-800 px-2 py-0.5 rounded-md text-xs font-bold border border-tiffany-300 ml-1">
-                                <i class="fa-solid fa-pen-nib text-tiffany-600"></i> 黃老師
-                            </span>
-                        </span>
-                    </div>
-                </div>
-
-                <div class="space-y-6 text-slate-700">
-                    <!-- Item A -->
-                    <div class="bg-white p-5 rounded-2xl border border-tiffany-100 shadow-sm">
-                        <h3 class="text-lg font-bold text-brand-slateDark mb-3 flex items-center gap-2">
-                            <span class="w-7 h-7 rounded-lg bg-tiffany-100 text-tiffany-700 font-extrabold text-sm flex items-center justify-center">1</span>
-                            <span>11月份時間表</span>
-                        </h3>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-medium">
-                            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-tiffany-50/70 border border-tiffany-100">
-                                <i class="fa-solid fa-house-user text-tiffany-600 text-base"></i>
-                                <span><strong>星期六上午：</strong>屯門區上門補習</span>
-                            </div>
-                            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-tiffany-50/70 border border-tiffany-100">
-                                <i class="fa-solid fa-building text-tiffany-600 text-base"></i>
-                                <span><strong>星期六下午：</strong>匯賢一號上課</span>
-                            </div>
-                            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-tiffany-50/70 border border-tiffany-100">
-                                <i class="fa-solid fa-house-user text-tiffany-600 text-base"></i>
-                                <span><strong>星期日上午：</strong>屯門區上門補習</span>
-                            </div>
-                            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-tiffany-50/70 border border-tiffany-100">
-                                <i class="fa-solid fa-building text-tiffany-600 text-base"></i>
-                                <span><strong>星期日下午：</strong>匯賢一號上課</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Item B -->
-                    <div class="bg-white p-5 rounded-2xl border border-amber-200 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                        <div class="flex items-center gap-3">
-                            <span class="w-7 h-7 rounded-lg bg-amber-100 text-amber-700 font-extrabold text-sm flex items-center justify-center shrink-0">2</span>
-                            <div>
-                                <h3 class="text-lg font-bold text-brand-slateDark">11月份學費全免優惠</h3>
-                                <p class="text-xs text-slate-500 mt-0.5">名額有限，歡迎隨時向我們查詢詳細優惠！</p>
-                            </div>
-                        </div>
-                        <a href="https://wa.me/85270758984?text=你好，我想查詢11月份優惠詳情！" target="_blank" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm text-center shadow-md transition-colors flex items-center justify-center gap-2 shrink-0">
-                            <i class="fa-brands fa-whatsapp text-lg"></i>
-                            <span>請 WHATSAPP 查詢</span>
-                        </a>
                     </div>
                 </div>
             </div>
