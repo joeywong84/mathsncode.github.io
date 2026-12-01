@@ -202,44 +202,113 @@
     </div>
 </section>
 
-<!-- Latest News Section (最新消息) -->
+<!-- Latest News Section (最新消息 - 點擊主題展開) -->
 <section id="news" class="py-16 bg-gradient-to-b from-tiffany-50 to-tiffany-100/70 border-t border-tiffany-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-12">
+        <div class="text-center mb-10">
             <span class="text-tiffany-600 font-bold tracking-widest uppercase text-xs sm:text-sm bg-white px-4 py-1.5 rounded-full border border-tiffany-200 shadow-sm">Latest Updates</span>
             <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-slateDark mt-4 flex items-center justify-center gap-3">
                 <i class="fa-solid fa-bullhorn text-tiffany-500"></i>
                 <span>最新消息</span>
             </h2>
+            
         </div>
 
-        <div class="max-w-4xl mx-auto space-y-8">
-            <!-- News Card 1: 29-11-2026 (最新置頂喜訊) -->
-            <div class="tiffany-card-accent p-6 sm:p-8 rounded-3xl glow-tiffany relative overflow-hidden">
-                <div class="flex flex-wrap items-center justify-between pb-4 mb-6 border-b border-tiffany-200 gap-3">
-                    <div class="flex items-center gap-2 flex-wrap">
-                        <span class="px-3 py-1 rounded-full bg-amber-500 text-white text-xs font-bold shadow-sm">
-                            <i class="fa-solid fa-trophy mr-1"></i> 滿分喜訊
-                        </span>
-                        <span class="text-sm font-bold text-tiffany-700 flex items-center gap-1.5">
-                            <i class="fa-regular fa-calendar-alt"></i> 29 - 11 - 2026
-                            <span class="inline-flex items-center gap-1 bg-tiffany-100 text-tiffany-800 px-2 py-0.5 rounded-md text-xs font-bold border border-tiffany-300 ml-1">
-                                <i class="fa-solid fa-pen-nib text-tiffany-600"></i> 黃老師
+        <div class="max-w-4xl mx-auto space-y-4">
+            <!-- News Item 1: 1-12-2026 -->
+            <div class="tiffany-card-accent rounded-2xl overflow-hidden transition-all">
+                <button type="button" onclick="toggleNews(1)" class="w-full p-5 sm:px-7 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-tiffany-50/60 transition-colors">
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 min-w-0">
+                        <div class="flex items-center gap-2 shrink-0">
+                            <span class="px-2.5 py-0.5 rounded-full bg-tiffany-600 text-white text-xs font-bold shadow-sm">課堂公告</span>
+                            <span class="text-xs sm:text-sm font-bold text-tiffany-700">1 - 12 - 2026</span>
+                            <span class="inline-flex items-center gap-1 bg-tiffany-100 text-tiffany-800 px-2 py-0.5 rounded text-xs font-bold border border-tiffany-300">
+                                黃老師
                             </span>
-                        </span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-extrabold text-brand-slateDark truncate">
+                            12月份最新時間表及收費調整公告
+                        </h3>
+                    </div>
+                    <i id="news-icon-1" class="fa-solid fa-chevron-down text-tiffany-600 transition-transform duration-200 shrink-0"></i>
+                </button>
+
+                <div id="news-content-1" class="hidden px-5 pb-6 sm:px-7 sm:pb-7 pt-2 border-t border-tiffany-200/80 space-y-5 text-slate-700">
+                    <!-- December Schedule -->
+                    <div class="bg-white p-5 rounded-2xl border border-tiffany-100 shadow-sm">
+                        <h4 class="text-base sm:text-lg font-bold text-brand-slateDark mb-3 flex items-center gap-2">
+                            <span class="w-7 h-7 rounded-lg bg-tiffany-100 text-tiffany-700 font-extrabold text-sm flex items-center justify-center">
+                                <i class="fa-regular fa-clock"></i>
+                            </span>
+                            <span>12月份最新時間表</span>
+                        </h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm font-medium">
+                            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-tiffany-50/70 border border-tiffany-100">
+                                <i class="fa-solid fa-house-user text-tiffany-600 text-base shrink-0"></i>
+                                <span><strong>星期六：</strong>屯門區上門補習</span>
+                            </div>
+                            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-tiffany-50/70 border border-tiffany-100">
+                                <i class="fa-solid fa-house-user text-tiffany-600 text-base shrink-0"></i>
+                                <span><strong>星期日上午：</strong>屯門區上門補習</span>
+                            </div>
+                            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-tiffany-50/70 border border-tiffany-100">
+                                <i class="fa-solid fa-building text-tiffany-600 text-base shrink-0"></i>
+                                <span><strong>星期日下午：</strong>匯賢一號上課</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- December Fee Image (Smaller Thumbnail + Click to Zoom) -->
+                    <div class="bg-white p-5 rounded-2xl border border-tiffany-100 shadow-sm">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="text-base sm:text-lg font-bold text-brand-slateDark flex items-center gap-2">
+                                <span class="w-7 h-7 rounded-lg bg-amber-100 text-amber-600 font-extrabold text-sm flex items-center justify-center">
+                                    <i class="fa-solid fa-tags"></i>
+                                </span>
+                                <span>12月份收費</span>
+                            </h4>
+                            <span class="text-xs text-tiffany-600 font-semibold flex items-center gap-1">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i> 點擊縮圖放大
+                            </span>
+                        </div>
+                        <div class="flex justify-center">
+                            <div onclick="openImageModal('Dec2026Fee.jpg')" class="group relative inline-block rounded-xl overflow-hidden border border-tiffany-200 bg-slate-50 p-1.5 shadow-sm cursor-zoom-in">
+                                <img src="Dec2026Fee.jpg" alt="12月份最新標準收費表" class="w-48 sm:w-56 h-auto rounded-lg object-contain transition-transform duration-300 group-hover:scale-105" />
+                                <div class="absolute inset-0 bg-slate-900/0 group-hover:bg-slate-900/20 transition-colors flex items-center justify-center">
+                                    <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-white/95 text-tiffany-800 px-3 py-1.5 rounded-full text-xs font-bold shadow-md flex items-center gap-1">
+                                        <i class="fa-solid fa-expand"></i> 放大檢視
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="space-y-6 text-slate-700">
-                    <!-- Congratulation Message -->
-                    <div class="bg-white p-5 sm:p-6 rounded-2xl border border-tiffany-100 shadow-sm">
-                        <h3 class="text-lg sm:text-xl font-extrabold text-brand-slateDark mb-3 flex items-center gap-2">
-                            <span class="w-8 h-8 rounded-lg bg-amber-100 text-amber-600 text-base flex items-center justify-center shrink-0">
-                                <i class="fa-solid fa-star"></i>
+            <!-- News Item 2: 29-11-2026 -->
+            <div class="tiffany-card rounded-2xl overflow-hidden transition-all">
+                <button type="button" onclick="toggleNews(2)" class="w-full p-5 sm:px-7 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-tiffany-50/60 transition-colors">
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 min-w-0">
+                        <div class="flex items-center gap-2 shrink-0">
+                            <span class="px-2.5 py-0.5 rounded-full bg-amber-500 text-white text-xs font-bold shadow-sm">
+                                <i class="fa-solid fa-trophy mr-1"></i>滿分喜訊
                             </span>
-                            <span>熱烈祝賀！直資小學一年級 C 同學測驗勇奪滿分！</span>
+                            <span class="text-xs sm:text-sm font-bold text-tiffany-700">29 - 11 - 2026</span>
+                            <span class="inline-flex items-center gap-1 bg-tiffany-100 text-tiffany-800 px-2 py-0.5 rounded text-xs font-bold border border-tiffany-300">
+                                黃老師
+                            </span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-extrabold text-brand-slateDark truncate">
+                            熱烈祝賀！直資小學一年級 C 同學測驗勇奪滿分！
                         </h3>
-                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-5">
+                    </div>
+                    <i id="news-icon-2" class="fa-solid fa-chevron-down text-tiffany-600 transition-transform duration-200 shrink-0"></i>
+                </button>
+
+                <div id="news-content-2" class="hidden px-5 pb-6 sm:px-7 sm:pb-7 pt-2 border-t border-tiffany-200/80 space-y-5 text-slate-700">
+                    <!-- Congratulation Message -->
+                    <div class="bg-white p-5 rounded-2xl border border-tiffany-100 shadow-sm">
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-4">
                             恭喜直資小學一年級 <strong class="text-tiffany-700">C 同學</strong> 在 2026-2027 年度第一次數學測驗（P.1 First Term Challenge）中取得 <strong class="text-amber-600 text-base">60 / 60 滿分</strong>的滿意成績！努力付出終見成果，繼續加油！
                         </p>
 
@@ -265,29 +334,33 @@
                 </div>
             </div>
 
-            <!-- News Card 2: 14-11-2026 -->
-            <div class="tiffany-card p-6 sm:p-8 rounded-3xl relative overflow-hidden">
-                <div class="flex flex-wrap items-center justify-between pb-4 mb-6 border-b border-tiffany-200 gap-3">
-                    <div class="flex items-center gap-2 flex-wrap">
-                        <span class="px-3 py-1 rounded-full bg-tiffany-600 text-white text-xs font-bold shadow-sm">課堂公告</span>
-                        <span class="text-sm font-bold text-tiffany-700 flex items-center gap-1.5">
-                            <i class="fa-regular fa-calendar-alt"></i> 14 - 11 - 2026
-                            <span class="inline-flex items-center gap-1 bg-tiffany-100 text-tiffany-800 px-2 py-0.5 rounded-md text-xs font-bold border border-tiffany-300 ml-1">
-                                <i class="fa-solid fa-pen-nib text-tiffany-600"></i> 黃老師
+            <!-- News Item 3: 14-11-2026 -->
+            <div class="tiffany-card rounded-2xl overflow-hidden transition-all">
+                <button type="button" onclick="toggleNews(3)" class="w-full p-5 sm:px-7 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-tiffany-50/60 transition-colors">
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 min-w-0">
+                        <div class="flex items-center gap-2 shrink-0">
+                            <span class="px-2.5 py-0.5 rounded-full bg-tiffany-600 text-white text-xs font-bold shadow-sm">課堂公告</span>
+                            <span class="text-xs sm:text-sm font-bold text-tiffany-700">14 - 11 - 2026</span>
+                            <span class="inline-flex items-center gap-1 bg-tiffany-100 text-tiffany-800 px-2 py-0.5 rounded text-xs font-bold border border-tiffany-300">
+                                黃老師
                             </span>
-                        </span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-extrabold text-brand-slateDark truncate">
+                            11月份最新時間表及家長陪伴試堂安排
+                        </h3>
                     </div>
-                </div>
+                    <i id="news-icon-3" class="fa-solid fa-chevron-down text-tiffany-600 transition-transform duration-200 shrink-0"></i>
+                </button>
 
-                <div class="space-y-6 text-slate-700">
+                <div id="news-content-3" class="hidden px-5 pb-6 sm:px-7 sm:pb-7 pt-2 border-t border-tiffany-200/80 space-y-5 text-slate-700">
                     <!-- Schedule -->
                     <div class="bg-white p-5 rounded-2xl border border-tiffany-100 shadow-sm">
-                        <h3 class="text-lg font-bold text-brand-slateDark mb-3 flex items-center gap-2">
+                        <h4 class="text-base sm:text-lg font-bold text-brand-slateDark mb-3 flex items-center gap-2">
                             <span class="w-7 h-7 rounded-lg bg-tiffany-100 text-tiffany-700 font-extrabold text-sm flex items-center justify-center">
                                 <i class="fa-regular fa-clock"></i>
                             </span>
                             <span>11月份最新時間表</span>
-                        </h3>
+                        </h4>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-medium">
                             <div class="flex items-center gap-2.5 p-3 rounded-xl bg-tiffany-50/70 border border-tiffany-100">
                                 <i class="fa-solid fa-house-user text-tiffany-600 text-base"></i>
@@ -401,7 +474,7 @@
                         <i class="fa-solid fa-chart-line"></i>
                     </div>
                     <div>
-                        <h4 class="text-lg font-bold text-brand-slateDark mb-1">逆天勝率</h4>
+                        <h4 class="text-lg font-bold text-brand-slateDark mb-1">持續勝率</h4>
                         <p class="text-slate-600 text-sm leading-relaxed">
                             業界極少數能持續維持 <strong class="text-emerald-600 text-base font-bold">95% 學生合格率</strong> 的真正專科專教名師，實力有目共睹。
                         </p>
@@ -714,7 +787,7 @@
                         <option value="A.平日下午 (16:00 - 19:00)">平日下午 (16:00 - 19:00)</option>
                         <option value="B.星期六上午">星期六上午</option>
                         <option value="C.星期六下午">星期六下午</option>
-			<option value="D.星期日上午">星期日上午</option>
+                        <option value="D.星期日上午">星期日上午</option>
                         <option value="E.星期日下午">星期日下午</option>
                     </select>
                 </div>
@@ -898,6 +971,16 @@
     <i class="fa-brands fa-whatsapp"></i>
 </a>
 
+<!-- Image Zoom Modal (Lightbox) -->
+<div id="image-modal" onclick="closeImageModal()" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/80 backdrop-blur-sm hidden cursor-zoom-out">
+    <div class="relative max-w-3xl w-full flex flex-col items-center" onclick="event.stopPropagation()">
+        <button onclick="closeImageModal()" class="self-end mb-2 bg-white/90 hover:bg-white text-slate-800 px-3.5 py-1.5 rounded-full text-sm font-bold shadow-lg flex items-center gap-1.5 transition-colors">
+            <i class="fa-solid fa-xmark"></i> 關閉
+        </button>
+        <img id="modal-zoom-img" src="" alt="放大檢視圖片" class="max-h-[85vh] w-auto rounded-2xl shadow-2xl border-2 border-white object-contain bg-white" />
+    </div>
+</div>
+
 <!-- Confirmation Modal (Hidden by Default) -->
 <div id="booking-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm hidden">
     <div class="bg-white max-w-lg w-full p-8 rounded-3xl border border-tiffany-300 text-center relative shadow-2xl">
@@ -1047,6 +1130,22 @@
         });
     }
 
+    // Latest News Accordion Toggle
+    function toggleNews(id) {
+        const content = document.getElementById(`news-content-${id}`);
+        const icon = document.getElementById(`news-icon-${id}`);
+
+        if (content && icon) {
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+    }
+
     // FAQ Toggle
     function toggleFaq(id) {
         const answer = document.getElementById(`faq-answer-${id}`);
@@ -1066,6 +1165,31 @@
     function closeModal() {
         document.getElementById('booking-modal').classList.add('hidden');
     }
+
+    // Image Lightbox Functions
+    function openImageModal(src) {
+        const modal = document.getElementById('image-modal');
+        const img = document.getElementById('modal-zoom-img');
+        if (modal && img) {
+            img.src = src;
+            modal.classList.remove('hidden');
+        }
+    }
+
+    function closeImageModal() {
+        const modal = document.getElementById('image-modal');
+        if (modal) {
+            modal.classList.add('hidden');
+        }
+    }
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            closeImageModal();
+            closeModal();
+        }
+    });
 </script>
 </body>
 </html>
+```[cite: 3, 4]
