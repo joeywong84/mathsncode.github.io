@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-HK" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>屯門兒童及青少年編程課程 | Scratch 到 Python 運算思維 | MATHSNCODE</title>
+
+    <!-- Primary SEO Meta Tags -->
+    <meta name="description" content="MATHSNCODE 屯門中小學專科編程課程，由科大計算機工程學士、中大數據科學碩士及資深軟件系統架構師黃老師親授。無需編程基礎，1:3 小班教授 Scratch/Blockly 邏輯編程至 Python 及演算法實戰，培養運算思維！">
+    <meta name="keywords" content="屯門兒童編程班, 屯門青少年Python課程, Scratch編程課程, 運算思維訓練, STEM編程補習, 中小學Coding班, 匯賢一號編程班, 黃老師, MATHSNCODE">
+    <meta name="author" content="MATHSNCODE EDUCATION CENTRE">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <link rel="canonical" href="https://mathsncode.com/coding.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_HK">
+    <meta property="og:site_name" content="MATHSNCODE EDUCATION CENTRE">
+    <meta property="og:title" content="屯門兒童及青少年編程課程 | Scratch 到 Python 運算思維 | MATHSNCODE">
+    <meta property="og:description" content="由資深軟件工程師及名校碩士黃老師主理。從 Scratch/Blockly 圖像化邏輯進階至 Python 與演算法實戰，1:3 小班教學，零基礎適用！">
+    <meta property="og:url" content="https://mathsncode.com/coding.html">
+    <meta property="og:image" content="https://mathsncode.com/wong.jpg">
+
+    <!-- JSON-LD Structured Data: Course + BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "屯門中小學專科編程及運算思維課程（Scratch → Python）",
+      "description": "專為香港中小學生設計的 1:3 小班編程課程，由具備計算機工程學士、數據科學碩士及多年大型軟件開發實戰經驗的黃老師主理。課程由 Scratch 圖像化邏輯編程循序漸進至 Python 程式設計與演算法實戰，無需任何編程基礎。",
+      "provider": {
+        "@type": "EducationalOrganization",
+        "name": "MATHSNCODE EDUCATION CENTRE",
+        "url": "https://mathsncode.com/"
+      },
+      "instructor": {
+        "@type": "Person",
+        "name": "黃老師 (Master Wong)",
+        "jobTitle": "編程及數學首席導師",
+        "alumniOf": [
+          "香港科技大學計算機工程學士 (HKUST BEng in Computer Engineering)",
+          "香港中文大學數據科學及商業統計碩士 (CUHK MSc)"
+        ]
+      },
+      "educationalLevel": ["Primary School (P.1 - P.6)", "Secondary School (S.1 - S.6)"],
+      "teaches": ["Computational Thinking", "Scratch", "Blockly", "Python Programming", "Algorithms", "Debugging"],
+      "offers": {
+        "@type": "Offer",
+        "category": "免費邏輯評估及首堂免費體驗",
+        "url": "https://mathsncode.com/mis.html#booking"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首頁", "item": "https://mathsncode.com/" },
+        { "@type": "ListItem", "position": 2, "name": "編程及運算思維課程", "item": "https://mathsncode.com/coding.html" }
+      ]
+    }
+    </script>
+
+    <!-- Favicon / Chrome Tab Logo -->
+    <link rel="icon" type="image/svg+xml" href="mini_logo.svg">
+
+    <!-- Tailwind CSS -->
+    <script src="style.css"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q4908KD8R0"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-Q4908KD8R0');
+    </script>
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter & Noto Sans TC -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tiffany: {
+                            50: '#F4FBFB',
+                            100: '#EBF8F7',
+                            200: '#C7F0EC',
+                            300: '#9CE3DC',
+                            400: '#4DD0C4',
+                            500: '#00A8A8',
+                            600: '#008B8B',
+                            700: '#0D6868',
+                            800: '#0F5252',
+                            900: '#0E3B3B',
+                            darkBg: '#092323'
+                        },
+                        brand: {
+                            gold: '#D97706',
+                            goldLight: '#FBBF24',
+                            slateDark: '#0F172A',
+                            bodyText: '#1E293B'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans TC', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .tiffany-glass {
+            background: rgba(255, 255, 255, 0.82);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(199, 240, 236, 0.7);
+        }
+        .tiffany-card {
+            background: #FFFFFF;
+            border: 1px solid #C7F0EC;
+            box-shadow: 0 10px 30px -5px rgba(0, 168, 168, 0.07);
+        }
+        .tiffany-card-accent {
+            background: linear-gradient(135deg, #FFFFFF 0%, #F0FAF9 100%);
+            border: 1px solid #B2EBE5;
+            box-shadow: 0 12px 35px -5px rgba(0, 168, 168, 0.1);
+        }
+        .text-gradient-tiffany {
+            background: linear-gradient(135deg, #008B8B 0%, #0284C7 50%, #0D9488 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #D97706 0%, #B45309 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glow-tiffany {
+            box-shadow: 0 0 35px -5px rgba(0, 168, 168, 0.2);
+        }
+        .math-pattern {
+            background-image: radial-gradient(rgba(0, 168, 168, 0.12) 1.5px, transparent 1.5px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-tiffany-100 text-brand-bodyText font-sans antialiased selection:bg-tiffany-500 selection:text-white">
+
+<!-- Sticky Navbar (All Devices Show 4 Links Directly) -->
+<header class="sticky top-0 z-40 w-full border-b border-tiffany-200/80 bg-tiffany-100/95 backdrop-blur-md transition-all duration-300" id="navbar">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 sm:h-20 gap-2">
+            <a href="index.html" class="flex items-center space-x-2 shrink-0 group" aria-label="MATHSNCODE 首頁">
+                <img src="mini_logo.svg" alt="MATHSNCODE Education Centre Logo" class="h-10 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform" onerror="this.onerror=null; this.src='https://placehold.co/200x80/00a8a8/ffffff?text=MATHSNCODE';" />
+            </a>
+
+            <!-- Desktop & Tablet Nav Navigation (>= 768px) -->
+            <nav class="hidden md:flex items-center md:space-x-5 lg:space-x-8 text-sm font-semibold whitespace-nowrap" aria-label="主選單">
+                <a href="index.html" class="text-slate-700 hover:text-tiffany-600 transition-colors">首頁及最新消息</a>
+                <a href="maths.html" class="text-slate-700 hover:text-tiffany-600 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-calculator text-tiffany-600 text-xs"></i> 數學專科</a>
+                <a href="coding.html" class="text-tiffany-600 font-extrabold border-b-2 border-tiffany-500 pb-1 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-laptop-code text-tiffany-600 text-xs"></i> 編程課程</a>
+                <a href="mis.html" class="text-slate-700 hover:text-tiffany-600 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-circle-question text-amber-500 text-xs"></i> 常見問題及預約</a>
+            </nav>
+
+            <!-- CTA Button (Visible on All Devices) -->
+            <div class="flex items-center shrink-0">
+                <a href="mis.html#booking" class="px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-full bg-gradient-to-r from-tiffany-500 to-tiffany-600 hover:from-tiffany-600 hover:to-tiffany-700 text-white font-bold text-xs sm:text-sm shadow-md shadow-tiffany-500/20 transition-all transform hover:-translate-y-0.5 flex items-center gap-1.5 sm:gap-2 whitespace-nowrap">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>免費試堂評估</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Always-Visible 4-Link Navigation Bar (< 768px) -->
+    <nav class="md:hidden border-t border-tiffany-200/80 bg-white/95 px-2 py-1.5 flex items-center justify-around gap-1 text-xs sm:text-sm whitespace-nowrap overflow-x-auto" aria-label="手機主選單">
+        <a href="index.html" class="text-slate-700 hover:text-tiffany-600 font-semibold px-2 py-1.5">首頁及最新消息</a>
+        <a href="maths.html" class="text-slate-700 hover:text-tiffany-600 font-semibold px-2 py-1.5">數學專科</a>
+        <a href="coding.html" class="text-tiffany-700 font-extrabold border-b-2 border-tiffany-500 bg-tiffany-50/70 px-2 py-1.5 rounded-t-md">編程課程</a>
+        <a href="mis.html" class="text-slate-700 hover:text-tiffany-600 font-semibold px-2 py-1.5">常見問題及預約</a>
+    </nav>
+</header>
+
+<main>
+<!-- Page Hero -->
+<section class="relative overflow-hidden pt-12 pb-16 lg:pt-16 lg:pb-20 math-pattern border-b border-tiffany-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+        <nav class="text-xs sm:text-sm text-slate-500 mb-6 flex items-center justify-center gap-2" aria-label="麵包屑導覽">
+            <a href="index.html" class="hover:text-tiffany-600">首頁</a>
+            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+            <span class="text-tiffany-700 font-bold">編程課程</span>
+        </nav>
+
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-tiffany-200 text-tiffany-700 text-xs sm:text-sm font-bold shadow-sm mb-4">
+            <i class="fa-solid fa-laptop-code"></i> 無需基礎 ‧ 1:3 小班實戰 ‧ Scratch / Blockly → Python
+        </span>
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-brand-slateDark tracking-tight mb-6">
+            中小學<span class="text-gradient-tiffany">編程及運算思維課程</span>
+        </h1>
+        <p class="text-slate-600 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed mb-8">
+            編程是 AI 時代的通用語言！我們不單教寫代碼，更重點培養學生的<strong class="text-tiffany-800">運算思維（Computational Thinking）</strong>、問題拆解與除錯（Debugging）能力，讓孩子蛻變為<strong class="text-tiffany-800">「AI邏輯創作者」</strong>。
+        </p>
+        <a href="mis.html#booking" class="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-gradient-to-r from-tiffany-500 to-teal-700 hover:from-tiffany-600 hover:to-teal-800 text-white font-extrabold text-base shadow-lg shadow-tiffany-500/20 transition-all transform hover:-translate-y-0.5">
+            <i class="fa-solid fa-rocket"></i> 免費預約編程試堂
+        </a>
+    </div>
+</section>
+
+<!-- Computational Thinking Roadmap: Scratch -> Python -->
+<section id="roadmap" class="py-20 bg-white border-b border-tiffany-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <span class="text-tiffany-600 font-bold tracking-widest uppercase text-xs sm:text-sm bg-tiffany-100 px-4 py-1.5 rounded-full border border-tiffany-200">Learning Roadmap</span>
+            <h2 class="text-3xl sm:text-5xl font-extrabold text-brand-slateDark mt-4">🗺️ 運算思維路線圖：Scratch → Python</h2>
+            <p class="text-slate-600 mt-4 text-base sm:text-lg max-w-2xl mx-auto font-medium">
+                由淺入深三階段系統訓練，零基礎亦能輕鬆起步，並與數學邏輯相輔相成
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Stage 1 -->
+            <div class="tiffany-card p-8 rounded-3xl relative hover:border-tiffany-400 transition-all">
+                <div class="flex items-center justify-between mb-5">
+                    <span class="px-3.5 py-1 rounded-full bg-tiffany-500 text-white text-xs font-extrabold">STAGE 1 ‧ 啟蒙期</span>
+                    <i class="fa-solid fa-puzzle-piece text-3xl text-tiffany-500"></i>
+                </div>
+                <h3 class="text-2xl font-extrabold text-brand-slateDark mb-2">Scratch 圖像化邏輯</h3>
+                <p class="text-xs font-bold text-tiffany-700 mb-4">建議對象：小一至小四（零基礎適用）</p>
+                <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                    透過積木式編程免除英文打字與語法門檻，讓學生專注理解程式背後的邏輯結構，並將數學座標、角度與圖形概念融入互動小遊戲創作。
+                </p>
+                <ul class="space-y-2.5 text-sm font-medium text-slate-700">
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-tiffany-600"></i> 順序（Sequence）與迴圈（Loop）概念</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-tiffany-600"></i> 條件判斷（If-Else）與事件觸發</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-tiffany-600"></i> 結合數學座標、方向與基礎計分變數</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-tiffany-600"></i> 獨立設計動畫與互動小遊戲</li>
+                </ul>
+            </div>
+
+            <!-- Stage 2 -->
+            <div class="tiffany-card-accent p-8 rounded-3xl border-2 border-tiffany-300 relative hover:border-tiffany-500 transition-all">
+                <div class="flex items-center justify-between mb-5">
+                    <span class="px-3.5 py-1 rounded-full bg-sky-600 text-white text-xs font-extrabold">STAGE 2 ‧ 進階期</span>
+                    <i class="fa-brands fa-python text-3xl text-sky-600"></i>
+                </div>
+                <h3 class="text-2xl font-extrabold text-brand-slateDark mb-2">Python 程式設計實戰</h3>
+                <p class="text-xs font-bold text-sky-700 mb-4">建議對象：小五至初中（過渡文字編程）</p>
+                <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                    順利由圖像化過渡至全球最普及的 Python 語法。訓練學生將日常問題轉化為結構化代碼，並學習閱讀錯誤訊息與獨立除錯（Debugging）。
+                </p>
+                <ul class="space-y-2.5 text-sm font-medium text-slate-700">
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-sky-600"></i> 變數、資料型態、List 與 Dictionary</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-sky-600"></i> 函數（Function）與模組化思維</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-sky-600"></i> 系統化除錯（Debugging）與測試技巧</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-sky-600"></i> 製作實用小工具與數學解題程式</li>
+                </ul>
+            </div>
+
+            <!-- Stage 3 -->
+            <div class="tiffany-card p-8 rounded-3xl relative hover:border-amber-400 transition-all">
+                <div class="flex items-center justify-between mb-5">
+                    <span class="px-3.5 py-1 rounded-full bg-amber-500 text-white text-xs font-extrabold">STAGE 3 ‧ 深化期</span>
+                    <i class="fa-solid fa-microchip text-3xl text-amber-500"></i>
+                </div>
+                <h3 class="text-2xl font-extrabold text-brand-slateDark mb-2">演算法、數據與 AI 應用</h3>
+                <p class="text-xs font-bold text-amber-700 mb-4">建議對象：中學生（銜接 ICT / 科技競賽）</p>
+                <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                    深入演算法設計與效率分析，涵蓋排序、搜尋、遞歸及實用數據處理，為中學 ICT 科目、編程比賽及未來科技深造打下堅實基礎。
+                </p>
+                <ul class="space-y-2.5 text-sm font-medium text-slate-700">
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-600"></i> 經典演算法（Sorting / Searching / Recursion）</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-600"></i> 問題拆解（Decomposition）與模式識別</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-600"></i> 正確運用 AI 輔助編程與邏輯驗證</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-600"></i> 銜接中學 ICT 課程及專題研習實作</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center mt-14">
+            <a href="mis.html#booking" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-base transition-all transform hover:scale-105 shadow-lg shadow-amber-500/20">
+                <i class="fa-solid fa-calendar-check"></i> 立即預約免費編程試堂
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Master Wong Coding Experience Section -->
+<section id="master-wong-coding" class="py-20 bg-tiffany-100 border-b border-tiffany-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <span class="text-tiffany-600 font-bold tracking-widest uppercase text-xs sm:text-sm bg-white px-4 py-1.5 rounded-full border border-tiffany-200">Tech &amp; Engineering Mentor</span>
+            <h2 class="text-3xl sm:text-5xl font-extrabold text-brand-slateDark mt-4 flex items-center justify-center gap-3 flex-wrap">
+                <span>💻 黃老師的編程與工程實戰背景</span>
+            </h2>
+            <p class="text-slate-600 mt-4 text-base sm:text-lg max-w-2xl mx-auto font-medium">
+                不只是紙上談兵的教材導師，更是具備真實企業級軟件系統開發經驗的工程專家。
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-5">
+                <div class="tiffany-card-accent p-8 rounded-3xl relative overflow-hidden glow-tiffany text-center">
+                    <div class="relative mx-auto w-52 h-72 sm:w-60 sm:h-80 rounded-2xl overflow-hidden shadow-lg border-4 border-white mb-6 bg-tiffany-50 flex items-center justify-center">
+                        <img src="wong.jpg" alt="黃老師 Master Wong - MATHSNCODE 編程及運算思維導師" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/400x520/00a8a8/ffffff?text=Master+Wong';" />
+                    </div>
+                    <h3 class="text-2xl font-black text-brand-slateDark mb-1">黃老師 Master Wong</h3>
+                    <p class="text-tiffany-700 font-bold text-sm mb-4">創辦人 ‧ 編程及運算思維首席導師</p>
+                    <div class="flex flex-wrap justify-center gap-2 mb-6">
+                        <span class="inline-flex items-center gap-1.5 bg-sky-50 border border-sky-300 text-sky-700 px-3 py-1 rounded-full text-xs font-bold">
+                            <i class="fa-solid fa-microchip"></i> 科大計算機工程學士 (HKUST)
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 bg-amber-50 border border-amber-300 text-amber-700 px-3 py-1 rounded-full text-xs font-bold">
+                            <i class="fa-solid fa-chart-simple"></i> 中大數據科學碩士 (CUHK)
+                        </span>
+                    </div>
+                    <div class="border-t border-tiffany-200 pt-5 text-left bg-white/70 p-4 rounded-2xl border border-tiffany-100">
+                        <p class="text-slate-700 text-sm italic font-medium leading-relaxed">
+                            「編程不是冷冰冰的代碼，而是訓練大腦拆解複雜問題、創造未來的最佳工具。」
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 space-y-4">
+                <div class="tiffany-card p-6 rounded-2xl flex items-start gap-5 hover:border-tiffany-400 transition-all">
+                    <div class="w-14 h-14 rounded-xl bg-sky-100 border border-sky-300 flex items-center justify-center text-sky-600 text-2xl shrink-0">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-brand-slateDark mb-1">頂尖雙科班學歷</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            擁有<strong class="text-tiffany-700">香港科技大學計算機工程學士</strong>及<strong class="text-tiffany-700">香港中文大學數據科學及商業統計碩士</strong>學位，兼具硬件底層思維、軟件開發與數據分析視野。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="tiffany-card p-6 rounded-2xl flex items-start gap-5 hover:border-tiffany-400 transition-all">
+                    <div class="w-14 h-14 rounded-xl bg-tiffany-100 border border-tiffany-300 flex items-center justify-center text-tiffany-600 text-2xl shrink-0">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-brand-slateDark mb-1">企業級系統開發實戰</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            曾長期擔任大型跨國企業軟件方案開發主管（Solutions Development Lead），主導由系統架構設計、跨國團隊開發、雲端部署到自動化測試的完整軟件開發生命週期（SDLC）。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="tiffany-card p-6 rounded-2xl flex items-start gap-5 hover:border-amber-400 transition-all">
+                    <div class="w-14 h-14 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 text-2xl shrink-0">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-brand-slateDark mb-1">緊貼 AI 與自動化時代</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            熟悉 Python 自動化開發及現代 AI 編程輔助工具的實務應用，能引導學生在 AI 時代建立真正「寫得明、改得到、懂驗證」的核心邏輯力，而非盲目複製貼上。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="tiffany-card p-6 rounded-2xl flex items-start gap-5 hover:border-emerald-400 transition-all">
+                    <div class="w-14 h-14 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600 text-2xl shrink-0">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-brand-slateDark mb-1">懂技術更懂教學</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            結合 20 年中小學教育經驗，擅長將艱深的工程師概念轉化為小學生亦能秒懂的生活化比喻，循循善誘啟發興趣。
+                        </p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+        <div class="text-center mt-14">
+            <a href="mis.html#booking" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-base transition-all transform hover:scale-105 shadow-lg shadow-amber-500/20">
+                <i class="fa-solid fa-calendar-check"></i> 立即預約免費編程試堂
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+</main>
+
+<!-- Footer Section -->
+<footer class="bg-tiffany-900 border-t border-tiffany-800 text-tiffany-200 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+
+            <!-- Col 1: Brand -->
+            <div class="md:col-span-2">
+                <div class="flex items-center space-x-3 mb-4">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-tiffany-500 to-tiffany-300 flex items-center justify-center text-tiffany-900 font-black text-lg">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <span class="text-xl font-extrabold text-white tracking-wider">MATHSNCODE</span>
+                </div>
+                <p class="text-tiffany-200 text-sm leading-relaxed max-w-md mb-4 font-light">
+                    打破傳統、注入現代科技元素的教育中心。專業數學導師與編程專家攜手，培育具備邏輯思維的未來精英。
+                </p>
+                <p class="text-amber-400 text-xs font-bold">
+                    💎 首席名師：黃老師 Master Wong（香港中文大學碩士，深耕補習界 20 年）
+                </p>
+            </div>
+
+            <!-- Col 2: Navigation Links -->
+            <div>
+                <h4 class="text-white font-bold text-sm mb-4 uppercase tracking-wider">網站導覽</h4>
+                <ul class="space-y-2 text-sm text-tiffany-200">
+                    <li><a href="index.html" class="hover:text-tiffany-300 transition-colors">首頁及最新消息</a></li>
+                    <li><a href="maths.html" class="hover:text-tiffany-300 transition-colors">中小學數學專科</a></li>
+                    <li><a href="coding.html" class="hover:text-tiffany-300 transition-colors">編程及運算思維課程</a></li>
+                    <li><a href="mis.html#faq" class="hover:text-tiffany-300 transition-colors">家長常見問題 FAQ</a></li>
+                    <li><a href="mis.html#booking" class="hover:text-tiffany-300 transition-colors">預約免費評估及試堂</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Contact Info -->
+            <div>
+                <h4 class="text-white font-bold text-sm mb-4 uppercase tracking-wider">聯絡我們</h4>
+                <ul class="space-y-3 text-sm text-tiffany-200">
+                    <li class="flex items-center gap-2">
+                        <i class="fa-solid fa-graduation-cap text-tiffany-400"></i>
+                        <span>MATHSNCODE EDUCATION CENTRE</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fa-solid fa-location-dot text-tiffany-400"></i>
+                        <span>屯門匯賢一號 18 樓（屯門站步行 3 分鐘）</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i>
+                        <a href="https://wa.me/85270758984" target="_blank" rel="noopener noreferrer" class="hover:text-tiffany-300 transition-colors">WhatsApp：7075 8984</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fa-solid fa-users-viewfinder text-amber-400"></i>
+                        <span>1:3 極緻小班 ‧ 專科專教</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="border-t border-tiffany-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-tiffany-300">
+            <p>&copy; 2026 MATHSNCODE EDUCATION CENTRE. All rights reserved.</p>
+            <p class="mt-2 sm:mt-0 font-medium">🚀 新思維 ‧ 創未來｜屯門中小學編程及數學專家</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/85270758984?text=你好，我想查詢MATHSNCODE教育中心的免費數學/編程評估及免費試課安排！" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center text-3xl shadow-xl shadow-emerald-500/30 transform hover:scale-110 transition-all" aria-label="WhatsApp 查詢">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+
+</body>
+</html>
